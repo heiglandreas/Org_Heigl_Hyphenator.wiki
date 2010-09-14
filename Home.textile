@@ -12,7 +12,7 @@ A long time ago Franklin Marc Liang has writen a <a href="http://www.tug.org/doc
 
 I would not have stumbled over that without the code from Mathias Nater<mnater@mac.com> who adapted the mentioned algorithm for <a href="http://code.google.com/p/hyphenator">JavaScript</a>.
 
-So <a href="http://github.com/heiglandreas/Org_Heigl_Hyphenator/blob/master/dist/Org_Heigl_Ghostscript-Build_4.zip">here</a> you can get a Hyphenation-Algorithm for PHP based on the TeX-Hyphenation files.
+So <a href="http://github.com/heiglandreas/Org_Heigl_Hyphenator/downloads">here</a> you can get a Hyphenation-Algorithm for PHP based on the TeX-Hyphenation files.
 
 Basicallly the hyphenation works as shown in the example.
 
