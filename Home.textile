@@ -1,1 +1,39 @@
-Welcome to the Org_Heigl_Hyphenator wiki!
+h1. Hyphenate texts with PHP
+
+Hyphenation is something not widely used on the internet.
+
+But sometimes it is something you need to do in Browser-based applications.
+
+Just think of a PDF-File created on the fly by an application and the text is hyphenated in very strange ways or not at all. All just because of an algorithm that might hyphenate english texts in one way or an other but certainly not german, french or other texts.
+
+But it is possible with a bit of LaTeX (don’t worry, you need no kowledge of that whatsoever)
+
+A long time ago Franklin Marc Liang has writen a <a href="http://www.tug.org/docs/liang/liang-thesis.pdf"> thesis about Word Hyphenation by Computers</a> and this algorithm is the one I have adapted to PHP.
+
+I would not have stumbled over that without the code from Mathias Nater<mnater@mac.com> who adapted the mentioned algorithm for <a href="http://code.google.com/p/hyphenator">JavaScript</a>.
+
+So <a href="http://github.com/heiglandreas/Org_Heigl_Hyphenator/blob/master/dist/Org_Heigl_Ghostscript-Build_4.zip">here</a> you can get a Hyphenation-Algorithm for PHP based on the TeX-Hyphenation files.
+
+Basicallly the hyphenation works as shown in the example.
+
+<pre><code language="php">include_once 'Org/Heigl/Hyphenator.php';
+// Create an Instance for the locale of your choice.
+// Note that a hyphenation-file has to be present
+// in the folder /Org/Heigl/Hyphenator/parsedFiles/ for that locale!
+$hyphenator = Org_Heigl_Hyphenator::getInstance ( 'de_DE' );
+// What character shall be used as Hyphenation-Character.
+// This defaults to ASCII 173.
+$hyphenator -&gt; setHyphen ( '-' )
+// How many Characters have to stay to the right of the
+// hyphenation character.
+            -&gt; setRightMin ( 2 )
+// What characters are trated in a special way.
+            -&gt; setSpecialChars ( 'äüöß' ); 
+ 
+$string = 'This is the String you want to be hyphenated'; 
+ 
+$hyphenatedString = $hyphenator -&gt; hyphenate ( $string );</code></pre>
+
+Alternatively you can simply use
+
+<code language="php">$hyphenatedString = Org_Heigl_Hyphenator::parse ( $string );</code>
