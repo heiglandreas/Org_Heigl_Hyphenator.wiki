@@ -23,17 +23,19 @@ Basicallly the hyphenation works as shown in the example.
 $hyphenator = Org_Heigl_Hyphenator::getInstance ( 'de_DE' );
 // What character shall be used as Hyphenation-Character.
 // This defaults to ASCII 173.
-$hyphenator -&gt; setHyphen ( '-' )
+$hyphenator->setHyphen ( '-' )
 // How many Characters have to stay to the right of the
 // hyphenation character.
-            -&gt; setRightMin ( 2 )
+           ->setRightMin ( 2 )
 // What characters are trated in a special way.
-            -&gt; setSpecialChars ( 'äüöß' ); 
+           ->setSpecialChars ( 'äüöß' ); 
  
 $string = 'This is the String you want to be hyphenated'; 
  
-$hyphenatedString = $hyphenator -&gt; hyphenate ( $string );</code></pre>
+$hyphenatedString = $hyphenator->hyphenate ( $string );</code></pre>
 
 Alternatively you can simply use
 
 <code language="php">$hyphenatedString = Org_Heigl_Hyphenator::parse ( $string );</code>
+
+*CAVEAT: Org_Heigl_Hyphenator currently is not UTF-8-safe!!* We are currently working on that!
