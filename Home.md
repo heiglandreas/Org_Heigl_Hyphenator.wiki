@@ -4,4 +4,4 @@ Version 2 of the Org\Heigl\Hyphenator-package is a complete rewrite of the origi
 
 The new version is written for PHP 5.3 or above and requires the mbstring-extension and UTF-8-input.
 
-More Information can be found in the [manual](http://hyphenator.heigl.org/development/manual) or the [API](http://hyphenator.heigl.org/documentation/api).
+More Information can be found in the [manual](http://hyphenator.heigl.org/documentation/manual) or the [API](http://hyphenator.heigl.org/documentation/api).
